@@ -32,12 +32,7 @@ public class StorageService {
         result.addAll(articles.values());
         return result;
     }
-    /*public Map<UUID,Searchable> getAllSearchables() {
-        Map<UUID,Searchable> result = new HashMap<>();
-        result.putAll(products);
-        result.putAll(articles);
-        return result;
-    }*/
+
     private void initTestData() {
         Article article1 = new Article(UUID.randomUUID(),"Article1","Text1");
         SimpleProduct beer = new SimpleProduct(UUID.randomUUID(),"пиво",70);
@@ -54,6 +49,15 @@ public class StorageService {
 
         products.put(beer.getId(), beer);
         products.put(chips.getId(), chips);
+        products.put(water.getId(), water);
+        products.put(chips.getId(), chips);
+        products.put(chicken.getId(), chicken);
+        products.put(cola.getId(), cola);
+        products.put(mead.getId(), beer);
+        products.put(eggs.getId(), eggs);
+        products.put(tea.getId(), tea);
+        products.put(water2.getId(), water2);
+
 
         articles.put(article1.getId(), article1);
         articles.put(article2.getId(), article2);

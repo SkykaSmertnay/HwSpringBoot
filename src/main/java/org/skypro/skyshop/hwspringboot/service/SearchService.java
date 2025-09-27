@@ -15,7 +15,7 @@ public class SearchService {
     }
     public List<SearchResult> search(String pattern) {
         return storageService.getAllSearchables().stream()
-                .filter(s -> s.getSearchedName().contains(pattern))
+               .filter(s -> s.getSearchedName().toLowerCase().contains(pattern.toLowerCase()))
                 .map(SearchResult::fromSearchable)
                 .collect(Collectors.toList());
     }

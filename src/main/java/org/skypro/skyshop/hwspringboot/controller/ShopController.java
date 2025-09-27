@@ -6,6 +6,7 @@ import org.skypro.skyshop.hwspringboot.model.article.Article;
 import org.skypro.skyshop.hwspringboot.model.product.Product;
 import org.skypro.skyshop.hwspringboot.searchengine.SearchResult;
 import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
 import java.util.Collection;
@@ -28,7 +29,7 @@ public class ShopController {
         return storageService.getAllArticles();
     }
     @GetMapping("/search")
-    public List<SearchResult> search(String pattern){
+    public List<SearchResult> search(@RequestParam String pattern){
         return searchService.search(pattern);
     }
 
