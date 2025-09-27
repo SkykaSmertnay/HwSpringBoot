@@ -7,7 +7,7 @@ import java.util.Objects;
 import java.util.UUID;
 
 public abstract class Product implements Searchable {
-    protected String name;
+    private String name;
     private final UUID id;
 
 

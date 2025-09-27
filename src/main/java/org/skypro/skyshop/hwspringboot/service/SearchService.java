@@ -1,6 +1,6 @@
-package org.skypro.skyshop.hwspringboot.marketService;
+package org.skypro.skyshop.hwspringboot.service;
 
-import org.skypro.skyshop.hwspringboot.searchEngine.SearchResult;
+import org.skypro.skyshop.hwspringboot.searchengine.SearchResult;
 import org.springframework.stereotype.Service;
 
 import java.util.List;

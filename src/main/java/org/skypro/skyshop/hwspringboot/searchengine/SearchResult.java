@@ -1,21 +1,21 @@
-package org.skypro.skyshop.hwspringboot.searchEngine;
+package org.skypro.skyshop.hwspringboot.searchengine;
 
 import org.skypro.skyshop.hwspringboot.model.search.Searchable;
 
 import java.util.UUID;
 
 public class SearchResult {
-    private final UUID id;
+    private final String id;
     private final String name;
     private final String contentType;
 
-    public SearchResult(UUID id, String name, String contentType) {
-        this.id = id;
+    private SearchResult(UUID id, String name, String contentType) {
+        this.id = id.toString();
         this.name = name;
         this.contentType = contentType;
     }
 
-    public UUID getId() {
+    public String getId() {
         return id;
     }
 

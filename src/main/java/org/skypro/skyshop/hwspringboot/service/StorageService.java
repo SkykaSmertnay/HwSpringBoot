@@ -1,4 +1,4 @@
-package org.skypro.skyshop.hwspringboot.marketService;
+package org.skypro.skyshop.hwspringboot.service;
 
 
 import org.skypro.skyshop.hwspringboot.model.article.Article;
