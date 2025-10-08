@@ -1,0 +1,22 @@
+package org.skypro.skyshop.hwspringboot.service;
+
+import org.skypro.skyshop.hwspringboot.searchengine.SearchResult;
+import org.springframework.stereotype.Service;
+
+import java.util.List;
+import java.util.stream.Collectors;
+
+@Service
+public class SearchService {
+    private final StorageService storageService;
+
+    public SearchService(StorageService storageService) {
+        this.storageService = storageService;
+    }
+    public List<SearchResult> search(String pattern) {
+        return storageService.getAllSearchables().stream()
+               .filter(s -> s.getSearchedName().toLowerCase().contains(pattern.toLowerCase()))
+                .map(SearchResult::fromSearchable)
+                .collect(Collectors.toList());
+    }
+}
