@@ -11,7 +11,7 @@ import org.springframework.web.bind.annotation.RestControllerAdvice;
 public class ShopControllerAdvice {
 
     @ExceptionHandler(NoSuchProductException.class)
-    public ResponseEntity<String> handleNoSuchProduct(NoSuchProductException e) {
+    public ResponseEntity<String> handleNoSuchProduct(Exception e) {
         return ResponseEntity.status(404).body(e.getMessage());
 
     }
