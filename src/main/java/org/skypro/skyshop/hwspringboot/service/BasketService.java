@@ -1,5 +1,6 @@
 package org.skypro.skyshop.hwspringboot.service;
 
+import org.skypro.skyshop.hwspringboot.exception.NoSuchProductException;
 import org.skypro.skyshop.hwspringboot.model.basket.BasketItem;
 import org.skypro.skyshop.hwspringboot.model.basket.ProductBasket;
 import org.skypro.skyshop.hwspringboot.model.basket.UserBasket;
@@ -30,7 +31,7 @@ public class BasketService {
         Optional<Product> product = storageService.getProductById(id);
 
         if (product.isEmpty()) {
-            throw new IllegalArgumentException("Товар с ID " + id + " не найден");
+            throw new NoSuchProductException(id);
         }
 
         productBasket.addProduct(id);
